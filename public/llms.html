@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Vita 的自研模型：Vireqo 模型家族。"
+    />
+    <title>Vita — 自研模型</title>
+
+    <link rel="canonical" href="https://vita0818.github.io/Personal-Page/llms.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=home-fix-20260818-4" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#content">跳到正文 / Skip to content</a>
+
+    <main id="content" class="shell detail-page">
+      <a class="back-link" href="./index.html">← 返回首页 / Back to home</a>
+
+      <header class="detail-header">
+        <p class="detail-index">02</p>
+        <h1>自研模型</h1>
+        <p class="detail-subtitle">Self-built models</p>
+      </header>
+
+      <p class="detail-intro">
+        Vireqo 是一个基于 PrismML/Bonsai-27B 的 0-1
+        权重骨架的、采用 Qwen3.8-27B 的关键组件的模型家族，追求在 Bonsai
+        的极致量化下提供向 Qwen3.8-27B 靠拢的能力。标准版为 0/1
+        量化，Plus 版为 -1/0/+1 量化。T 为 thinking 模型，VL 为视觉模型。
+      </p>
+
+      <div class="detail-grid">
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27B-260816" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27B-260816</span>
+          <span class="model-desc">基础文本模型 · 0/1 量化 · 260816 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27B-Plus-260816" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27B-Plus-260816</span>
+          <span class="model-desc">基础文本模型 · -1/0/+1 量化 · 260816 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27T-260818" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27T-260818</span>
+          <span class="model-desc">Thinking 模型 · 0/1 量化 · 260818 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27T-Plus-260818" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27T-Plus-260818</span>
+          <span class="model-desc">Thinking 模型 · -1/0/+1 量化 · 260818 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27VL-260818" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27VL-260818</span>
+          <span class="model-desc">视觉模型 · 0/1 量化 · 260818 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27VL-Plus-260818" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27VL-Plus-260818</span>
+          <span class="model-desc">视觉模型 · -1/0/+1 量化 · 260818 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27VT-260818" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27VT-260818</span>
+          <span class="model-desc">视觉 + Thinking 模型 · 0/1 量化 · 260818 版</span>
+        </a>
+        <a class="model-card" href="https://huggingface.co/Vita0818/Vireqo-27VT-Plus-260818" target="_blank" rel="noreferrer">
+          <span class="model-name">Vireqo-27VT-Plus-260818</span>
+          <span class="model-desc">视觉 + Thinking 模型 · -1/0/+1 量化 · 260818 版</span>
+        </a>
+      </div>
+    </main>
+  </body>
+</html>
